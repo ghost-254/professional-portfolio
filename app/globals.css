@@ -1,0 +1,172 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated color tokens to wealth and prosperity theme with emerald green and gold */
+  --background: #ffffff; /* Pure white */
+  --foreground: #333333; /* Deep charcoal */
+  --card: #f5f5f5; /* Light cream */
+  --card-foreground: #333333; /* Deep charcoal */
+  --popover: #ffffff; /* Pure white */
+  --popover-foreground: #333333; /* Deep charcoal */
+  --primary: #059669; /* Emerald green */
+  --primary-foreground: #ffffff; /* White */
+  --secondary: #d6af2d; /* Gold */
+  --secondary-foreground: #ffffff; /* White */
+  --muted: #f5f5f5; /* Light cream */
+  --muted-foreground: #333333; /* Deep charcoal */
+  --accent: #d6af2d; /* Gold */
+  --accent-foreground: #333333; /* Deep charcoal */
+  --destructive: #dc2626; /* Error red */
+  --destructive-foreground: #ffffff; /* White */
+  --border: #e0e0e0; /* Light gray border */
+  --input: #ffffff; /* White input */
+  --ring: rgba(5, 150, 105, 0.5); /* Emerald with opacity */
+  --chart-1: #059669; /* Emerald green */
+  --chart-2: #d6af2d; /* Gold */
+  --chart-3: #333333; /* Deep charcoal */
+  --chart-4: #f5f5f5; /* Light cream */
+  --chart-5: #ffffff; /* White */
+  --radius: 0.5rem;
+  --sidebar: #ffffff; /* White */
+  --sidebar-foreground: #333333; /* Deep charcoal */
+  --sidebar-primary: #f5f5f5; /* Light cream */
+  --sidebar-primary-foreground: #333333; /* Deep charcoal */
+  --sidebar-accent: #d6af2d; /* Gold */
+  --sidebar-accent-foreground: #333333; /* Deep charcoal */
+  --sidebar-border: #e0e0e0; /* Light gray border */
+  --sidebar-ring: rgba(5, 150, 105, 0.5); /* Emerald with opacity */
+}
+
+.dark {
+  /* Updated dark mode tokens to maintain wealth theme with darker backgrounds */
+  --background: #1a1a1a; /* Very dark charcoal */
+  --foreground: #ffffff; /* White */
+  --card: #2a2a2a; /* Dark gray */
+  --card-foreground: #ffffff; /* White */
+  --popover: #1a1a1a; /* Very dark charcoal */
+  --popover-foreground: #ffffff; /* White */
+  --primary: #10b981; /* Brighter emerald */
+  --primary-foreground: #ffffff; /* White */
+  --secondary: #fbbf24; /* Brighter gold */
+  --secondary-foreground: #1a1a1a; /* Very dark charcoal */
+  --muted: #2a2a2a; /* Dark gray */
+  --muted-foreground: #d1d5db; /* Light gray */
+  --accent: #fbbf24; /* Brighter gold */
+  --accent-foreground: #1a1a1a; /* Very dark charcoal */
+  --destructive: #ef4444; /* Brighter red */
+  --destructive-foreground: #ffffff; /* White */
+  --border: #404040; /* Medium gray border */
+  --input: #2a2a2a; /* Dark gray */
+  --ring: rgba(16, 185, 129, 0.5); /* Brighter emerald with opacity */
+  --chart-1: #10b981; /* Brighter emerald */
+  --chart-2: #fbbf24; /* Brighter gold */
+  --chart-3: #ffffff; /* White */
+  --chart-4: #2a2a2a; /* Dark gray */
+  --chart-5: #1a1a1a; /* Very dark charcoal */
+  --sidebar: #2a2a2a; /* Dark gray */
+  --sidebar-foreground: #ffffff; /* White */
+  --sidebar-primary: #10b981; /* Brighter emerald */
+  --sidebar-primary-foreground: #ffffff; /* White */
+  --sidebar-accent: #fbbf24; /* Brighter gold */
+  --sidebar-accent-foreground: #1a1a1a; /* Very dark charcoal */
+  --sidebar-border: #404040; /* Medium gray border */
+  --sidebar-ring: rgba(16, 185, 129, 0.5); /* Brighter emerald with opacity */
+}
+
+@theme inline {
+  --font-sans: var(--font-source-sans-pro);
+  --font-serif: var(--font-playfair-display);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+}
+
+/* Added custom animations for the modern design */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes gradient-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
+
+.glass-effect {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
