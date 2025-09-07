@@ -4,76 +4,74 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated color tokens to wealth and prosperity theme with emerald green and gold */
-  --background: #ffffff; /* Pure white */
-  --foreground: #333333; /* Deep charcoal */
-  --card: #f5f5f5; /* Light cream */
-  --card-foreground: #333333; /* Deep charcoal */
-  --popover: #ffffff; /* Pure white */
-  --popover-foreground: #333333; /* Deep charcoal */
-  --primary: #059669; /* Emerald green */
-  --primary-foreground: #ffffff; /* White */
-  --secondary: #d6af2d; /* Gold */
-  --secondary-foreground: #ffffff; /* White */
-  --muted: #f5f5f5; /* Light cream */
-  --muted-foreground: #333333; /* Deep charcoal */
-  --accent: #d6af2d; /* Gold */
-  --accent-foreground: #333333; /* Deep charcoal */
-  --destructive: #dc2626; /* Error red */
+  /* Updated color tokens to wealth and prosperity theme with emerald green and gold */ /* Pure white */ /* Deep charcoal */
+  --card: oklch(1 0 0); /* Light cream */
+  --card-foreground: oklch(0.145 0 0); /* Deep charcoal */
+  --popover: oklch(1 0 0); /* Pure white */
+  --popover-foreground: oklch(0.145 0 0); /* Deep charcoal */
+  --primary: oklch(0.205 0 0); /* Emerald green */
+  --primary-foreground: oklch(0.985 0 0); /* White */
+  --secondary: oklch(0.97 0 0); /* Gold */
+  --secondary-foreground: oklch(0.205 0 0); /* White */
+  --muted: oklch(0.97 0 0); /* Light cream */
+  --muted-foreground: oklch(0.556 0 0); /* Deep charcoal */
+  --accent: oklch(0.97 0 0); /* Gold */
+  --accent-foreground: oklch(0.205 0 0); /* Deep charcoal */
+  --destructive: oklch(0.577 0.245 27.325); /* Error red */
   --destructive-foreground: #ffffff; /* White */
-  --border: #e0e0e0; /* Light gray border */
-  --input: #ffffff; /* White input */
-  --ring: rgba(5, 150, 105, 0.5); /* Emerald with opacity */
-  --chart-1: #059669; /* Emerald green */
-  --chart-2: #d6af2d; /* Gold */
-  --chart-3: #333333; /* Deep charcoal */
-  --chart-4: #f5f5f5; /* Light cream */
-  --chart-5: #ffffff; /* White */
-  --radius: 0.5rem;
-  --sidebar: #ffffff; /* White */
-  --sidebar-foreground: #333333; /* Deep charcoal */
-  --sidebar-primary: #f5f5f5; /* Light cream */
-  --sidebar-primary-foreground: #333333; /* Deep charcoal */
-  --sidebar-accent: #d6af2d; /* Gold */
-  --sidebar-accent-foreground: #333333; /* Deep charcoal */
-  --sidebar-border: #e0e0e0; /* Light gray border */
-  --sidebar-ring: rgba(5, 150, 105, 0.5); /* Emerald with opacity */
+  --border: oklch(0.922 0 0); /* Light gray border */
+  --input: oklch(0.922 0 0); /* White input */
+  --ring: oklch(0.708 0 0); /* Emerald with opacity */
+  --chart-1: oklch(0.646 0.222 41.116); /* Emerald green */
+  --chart-2: oklch(0.6 0.118 184.704); /* Gold */
+  --chart-3: oklch(0.398 0.07 227.392); /* Deep charcoal */
+  --chart-4: oklch(0.828 0.189 84.429); /* Light cream */
+  --chart-5: oklch(0.769 0.188 70.08); /* White */
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0); /* White */
+  --sidebar-foreground: oklch(0.145 0 0); /* Deep charcoal */
+  --sidebar-primary: oklch(0.205 0 0); /* Light cream */
+  --sidebar-primary-foreground: oklch(0.985 0 0); /* Deep charcoal */
+  --sidebar-accent: oklch(0.97 0 0); /* Gold */
+  --sidebar-accent-foreground: oklch(0.205 0 0); /* Deep charcoal */
+  --sidebar-border: oklch(0.922 0 0); /* Light gray border */
+  --sidebar-ring: oklch(0.708 0 0); /* Emerald with opacity */ --background: oklch(1 0 0); --foreground: oklch(0.145 0 0);
 }
 
 .dark {
   /* Updated dark mode tokens to maintain wealth theme with darker backgrounds */
-  --background: #1a1a1a; /* Very dark charcoal */
-  --foreground: #ffffff; /* White */
-  --card: #2a2a2a; /* Dark gray */
-  --card-foreground: #ffffff; /* White */
-  --popover: #1a1a1a; /* Very dark charcoal */
-  --popover-foreground: #ffffff; /* White */
-  --primary: #10b981; /* Brighter emerald */
-  --primary-foreground: #ffffff; /* White */
-  --secondary: #fbbf24; /* Brighter gold */
-  --secondary-foreground: #1a1a1a; /* Very dark charcoal */
-  --muted: #2a2a2a; /* Dark gray */
-  --muted-foreground: #d1d5db; /* Light gray */
-  --accent: #fbbf24; /* Brighter gold */
-  --accent-foreground: #1a1a1a; /* Very dark charcoal */
-  --destructive: #ef4444; /* Brighter red */
+  --background: oklch(0.145 0 0); /* Very dark charcoal */
+  --foreground: oklch(0.985 0 0); /* White */
+  --card: oklch(0.205 0 0); /* Dark gray */
+  --card-foreground: oklch(0.985 0 0); /* White */
+  --popover: oklch(0.205 0 0); /* Very dark charcoal */
+  --popover-foreground: oklch(0.985 0 0); /* White */
+  --primary: oklch(0.922 0 0); /* Brighter emerald */
+  --primary-foreground: oklch(0.205 0 0); /* White */
+  --secondary: oklch(0.269 0 0); /* Brighter gold */
+  --secondary-foreground: oklch(0.985 0 0); /* Very dark charcoal */
+  --muted: oklch(0.269 0 0); /* Dark gray */
+  --muted-foreground: oklch(0.708 0 0); /* Light gray */
+  --accent: oklch(0.269 0 0); /* Brighter gold */
+  --accent-foreground: oklch(0.985 0 0); /* Very dark charcoal */
+  --destructive: oklch(0.704 0.191 22.216); /* Brighter red */
   --destructive-foreground: #ffffff; /* White */
-  --border: #404040; /* Medium gray border */
-  --input: #2a2a2a; /* Dark gray */
-  --ring: rgba(16, 185, 129, 0.5); /* Brighter emerald with opacity */
-  --chart-1: #10b981; /* Brighter emerald */
-  --chart-2: #fbbf24; /* Brighter gold */
-  --chart-3: #ffffff; /* White */
-  --chart-4: #2a2a2a; /* Dark gray */
-  --chart-5: #1a1a1a; /* Very dark charcoal */
-  --sidebar: #2a2a2a; /* Dark gray */
-  --sidebar-foreground: #ffffff; /* White */
-  --sidebar-primary: #10b981; /* Brighter emerald */
-  --sidebar-primary-foreground: #ffffff; /* White */
-  --sidebar-accent: #fbbf24; /* Brighter gold */
-  --sidebar-accent-foreground: #1a1a1a; /* Very dark charcoal */
-  --sidebar-border: #404040; /* Medium gray border */
-  --sidebar-ring: rgba(16, 185, 129, 0.5); /* Brighter emerald with opacity */
+  --border: oklch(1 0 0 / 10%); /* Medium gray border */
+  --input: oklch(1 0 0 / 15%); /* Dark gray */
+  --ring: oklch(0.556 0 0); /* Brighter emerald with opacity */
+  --chart-1: oklch(0.488 0.243 264.376); /* Brighter emerald */
+  --chart-2: oklch(0.696 0.17 162.48); /* Brighter gold */
+  --chart-3: oklch(0.769 0.188 70.08); /* White */
+  --chart-4: oklch(0.627 0.265 303.9); /* Dark gray */
+  --chart-5: oklch(0.645 0.246 16.439); /* Very dark charcoal */
+  --sidebar: oklch(0.205 0 0); /* Dark gray */
+  --sidebar-foreground: oklch(0.985 0 0); /* White */
+  --sidebar-primary: oklch(0.488 0.243 264.376); /* Brighter emerald */
+  --sidebar-primary-foreground: oklch(0.985 0 0); /* White */
+  --sidebar-accent: oklch(0.269 0 0); /* Brighter gold */
+  --sidebar-accent-foreground: oklch(0.985 0 0); /* Very dark charcoal */
+  --sidebar-border: oklch(1 0 0 / 10%); /* Medium gray border */
+  --sidebar-ring: oklch(0.556 0 0); /* Brighter emerald with opacity */
 }
 
 @theme inline {
@@ -169,4 +167,13 @@
   backdrop-filter: blur(10px);
   background: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
 }
