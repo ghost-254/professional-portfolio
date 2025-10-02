@@ -1,44 +1,43 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Playfair_Display, Source_Sans_3 as Source_Sans_Pro, Geist_Mono } from "next/font/google"
+import { Inter, Roboto } from "next/font/google"
 import "./globals.css"
+import Header from "@/components/layout/header"
+import Footer from "@/components/layout/footer"
 
-const playfairDisplay = Playfair_Display({
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-playfair-display",
+  variable: "--font-inter",
   display: "swap",
 })
 
-const sourceSansPro = Source_Sans_Pro({
+const roboto = Roboto({
+  weight: ["400", "500", "700"],
   subsets: ["latin"],
-  weight: ["300", "400", "600", "700"],
-  variable: "--font-source-sans-pro",
-  display: "swap",
-})
-
-const geistMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-geist-mono",
+  variable: "--font-roboto",
   display: "swap",
 })
 
 export const metadata: Metadata = {
-  title: "Neville Otieno - Product Designer & Digital Marketing Expert",
+  title: "The GenZ United Foundation | By the Youth, For the Nation",
   description:
-    "Versatile professional with 3+ years of experience in product design, digital marketing, and web development. Creating human-centered solutions that drive results.",
+    "GenZ-led, Kenyan-owned non-profit platform for community projects in health, education, water, and empowerment. Radical transparency, democratic leadership.",
+  keywords:
+    "GenZ, Kenya, youth, non-profit, community, health, education, water, empowerment, transparency, governance",
 }
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode
-}) {
+}>) {
   return (
-    <html
-      lang="en"
-      className={`${playfairDisplay.variable} ${sourceSansPro.variable} ${geistMono.variable} antialiased`}
-    >
-      <body>{children}</body>
+    <html lang="en" className={`${inter.variable} ${roboto.variable}`}>
+      <body className="antialiased">
+        <Header />
+        <main className="min-h-screen">{children}</main>
+        <Footer />
+      </body>
     </html>
   )
 }

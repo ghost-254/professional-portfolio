@@ -4,80 +4,79 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated color tokens to wealth and prosperity theme with emerald green and gold */ /* Pure white */ /* Deep charcoal */
-  --card: oklch(1 0 0); /* Light cream */
-  --card-foreground: oklch(0.145 0 0); /* Deep charcoal */
-  --popover: oklch(1 0 0); /* Pure white */
-  --popover-foreground: oklch(0.145 0 0); /* Deep charcoal */
-  --primary: oklch(0.205 0 0); /* Emerald green */
-  --primary-foreground: oklch(0.985 0 0); /* White */
-  --secondary: oklch(0.97 0 0); /* Gold */
-  --secondary-foreground: oklch(0.205 0 0); /* White */
-  --muted: oklch(0.97 0 0); /* Light cream */
-  --muted-foreground: oklch(0.556 0 0); /* Deep charcoal */
-  --accent: oklch(0.97 0 0); /* Gold */
-  --accent-foreground: oklch(0.205 0 0); /* Deep charcoal */
-  --destructive: oklch(0.577 0.245 27.325); /* Error red */
-  --destructive-foreground: #ffffff; /* White */
-  --border: oklch(0.922 0 0); /* Light gray border */
-  --input: oklch(0.922 0 0); /* White input */
-  --ring: oklch(0.708 0 0); /* Emerald with opacity */
-  --chart-1: oklch(0.646 0.222 41.116); /* Emerald green */
-  --chart-2: oklch(0.6 0.118 184.704); /* Gold */
-  --chart-3: oklch(0.398 0.07 227.392); /* Deep charcoal */
-  --chart-4: oklch(0.828 0.189 84.429); /* Light cream */
-  --chart-5: oklch(0.769 0.188 70.08); /* White */
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0); /* White */
-  --sidebar-foreground: oklch(0.145 0 0); /* Deep charcoal */
-  --sidebar-primary: oklch(0.205 0 0); /* Light cream */
-  --sidebar-primary-foreground: oklch(0.985 0 0); /* Deep charcoal */
-  --sidebar-accent: oklch(0.97 0 0); /* Gold */
-  --sidebar-accent-foreground: oklch(0.205 0 0); /* Deep charcoal */
-  --sidebar-border: oklch(0.922 0 0); /* Light gray border */
-  --sidebar-ring: oklch(0.708 0 0); /* Emerald with opacity */ --background: oklch(1 0 0); --foreground: oklch(0.145 0 0);
+  --background: #ffffff;
+  --foreground: #1f2937;
+  --card: #f8fafc;
+  --card-foreground: #1f2937;
+  --popover: #ffffff;
+  --popover-foreground: #1f2937;
+  --primary: #001f3f;
+  --primary-foreground: #ffffff;
+  --secondary: #008000;
+  --secondary-foreground: #ffffff;
+  --muted: #f8fafc;
+  --muted-foreground: #64748b;
+  --accent: #ff4136;
+  --accent-foreground: #ffffff;
+  --destructive: #ff4136;
+  --destructive-foreground: #ffffff;
+  --border: #d1d5db;
+  --input: #f8fafc;
+  --ring: rgba(0, 31, 63, 0.2);
+  --chart-1: #008000;
+  --chart-2: #001f3f;
+  --chart-3: #ff4136;
+  --chart-4: #000000;
+  --chart-5: #64748b;
+  --radius: 0.5rem;
+  --sidebar: #f8fafc;
+  --sidebar-foreground: #1f2937;
+  --sidebar-primary: #001f3f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #008000;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #d1d5db;
+  --sidebar-ring: rgba(0, 0, 0, 0.1);
 }
 
 .dark {
-  /* Updated dark mode tokens to maintain wealth theme with darker backgrounds */
-  --background: oklch(0.145 0 0); /* Very dark charcoal */
-  --foreground: oklch(0.985 0 0); /* White */
-  --card: oklch(0.205 0 0); /* Dark gray */
-  --card-foreground: oklch(0.985 0 0); /* White */
-  --popover: oklch(0.205 0 0); /* Very dark charcoal */
-  --popover-foreground: oklch(0.985 0 0); /* White */
-  --primary: oklch(0.922 0 0); /* Brighter emerald */
-  --primary-foreground: oklch(0.205 0 0); /* White */
-  --secondary: oklch(0.269 0 0); /* Brighter gold */
-  --secondary-foreground: oklch(0.985 0 0); /* Very dark charcoal */
-  --muted: oklch(0.269 0 0); /* Dark gray */
-  --muted-foreground: oklch(0.708 0 0); /* Light gray */
-  --accent: oklch(0.269 0 0); /* Brighter gold */
-  --accent-foreground: oklch(0.985 0 0); /* Very dark charcoal */
-  --destructive: oklch(0.704 0.191 22.216); /* Brighter red */
-  --destructive-foreground: #ffffff; /* White */
-  --border: oklch(1 0 0 / 10%); /* Medium gray border */
-  --input: oklch(1 0 0 / 15%); /* Dark gray */
-  --ring: oklch(0.556 0 0); /* Brighter emerald with opacity */
-  --chart-1: oklch(0.488 0.243 264.376); /* Brighter emerald */
-  --chart-2: oklch(0.696 0.17 162.48); /* Brighter gold */
-  --chart-3: oklch(0.769 0.188 70.08); /* White */
-  --chart-4: oklch(0.627 0.265 303.9); /* Dark gray */
-  --chart-5: oklch(0.645 0.246 16.439); /* Very dark charcoal */
-  --sidebar: oklch(0.205 0 0); /* Dark gray */
-  --sidebar-foreground: oklch(0.985 0 0); /* White */
-  --sidebar-primary: oklch(0.488 0.243 264.376); /* Brighter emerald */
-  --sidebar-primary-foreground: oklch(0.985 0 0); /* White */
-  --sidebar-accent: oklch(0.269 0 0); /* Brighter gold */
-  --sidebar-accent-foreground: oklch(0.985 0 0); /* Very dark charcoal */
-  --sidebar-border: oklch(1 0 0 / 10%); /* Medium gray border */
-  --sidebar-ring: oklch(0.556 0 0); /* Brighter emerald with opacity */
+  --background: #0f172a;
+  --foreground: #f8fafc;
+  --card: #1e293b;
+  --card-foreground: #f8fafc;
+  --popover: #1e293b;
+  --popover-foreground: #f8fafc;
+  --primary: #001f3f;
+  --primary-foreground: #ffffff;
+  --secondary: #008000;
+  --secondary-foreground: #ffffff;
+  --muted: #1e293b;
+  --muted-foreground: #94a3b8;
+  --accent: #ff4136;
+  --accent-foreground: #ffffff;
+  --destructive: #ff4136;
+  --destructive-foreground: #ffffff;
+  --border: #334155;
+  --input: #1e293b;
+  --ring: rgba(248, 250, 252, 0.2);
+  --chart-1: #10b981;
+  --chart-2: #3b82f6;
+  --chart-3: #f59e0b;
+  --chart-4: #8b5cf6;
+  --chart-5: #ef4444;
+  --sidebar: #1e293b;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #001f3f;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #008000;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #334155;
+  --sidebar-ring: rgba(248, 250, 252, 0.1);
 }
 
 @theme inline {
-  --font-sans: var(--font-source-sans-pro);
-  --font-serif: var(--font-playfair-display);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Roboto Mono", monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -123,57 +122,19 @@
   body {
     @apply bg-background text-foreground font-sans;
   }
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    @apply font-serif;
-  }
 }
 
-/* Added custom animations for the modern design */
-@keyframes float {
+/* Added custom animations for VOTE button pulse */
+@keyframes pulse-glow {
   0%,
   100% {
-    transform: translateY(0px);
+    box-shadow: 0 0 0 0 rgba(255, 65, 54, 0.7);
   }
   50% {
-    transform: translateY(-20px);
+    box-shadow: 0 0 0 10px rgba(255, 65, 54, 0);
   }
 }
 
-@keyframes gradient-shift {
-  0%,
-  100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-.animate-gradient {
-  background-size: 200% 200%;
-  animation: gradient-shift 8s ease infinite;
-}
-
-.glass-effect {
-  backdrop-filter: blur(10px);
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-  body {
-    @apply bg-background text-foreground;
-  }
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite;
 }
